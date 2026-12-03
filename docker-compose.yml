@@ -1,0 +1,10 @@
+services:
+  inventarioapi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: inventarioapi:prod
+    container_name: inventarioapi-prod
+    ports:
+      - "8085:8080"
+    restart: unless-stopped
